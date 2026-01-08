@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Buildify - Architect Marketplace",
+  "description": "A high-end architectural design marketplace platform for connecting clients with top-tier architects.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
